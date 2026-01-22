@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop.co - Fashion Clothing Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #222;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ff6b6b;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #ff5252;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .trendy_clothes{
+            margin: 3rem 0;
+        }
+        
+        .section h2 {
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .card {
+            background: #f5f5f5;
+            padding: 1.5rem;
+            border-radius: 5px;
+            text-align: center;
+            transition: transform 0.3s;
+            width:100%;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+        
+        .card a {
+            display: inline-block;
+            background-color: #667eea;
+            color: white;
+            padding: 0.6rem 1.5rem;
+            text-decoration: none;
+            border-radius: 3px;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+        
+        .card a:hover {
+            background-color: #764ba2;
+        }
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Shop.co</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="new-arrivals.html">New Arrivals</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.8) 100%), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200') center/cover; background-blend-mode: overlay;">
+        <h1>Welcome to Shop.co</h1>
+        <p>Level up your wardrobe here</p>
+        <a href="new-arrivals.html" class="cta-button">Shop New Collection</a>
+    </section>
+    
+    <div class="container">
+        <section class="section">
+            <h2>New Arrivals</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Summer Collection</h3>
+                    <p>Fresh and vibrant styles for the season</p>
+                    <a href="new-arrivals.html">View Collection</a>
+                </div>
+                <div class="card">
+                    <h3>Men's Fashion</h3>
+                    <p>Classic and contemporary designs</p>
+                    <a href="shop.html?category=mens">Shop Now</a>
+                </div>
+                <div class="card">
+                    <h3>Women's Fashion</h3>
+                    <p>Elegant and trendy pieces</p>
+                    <a href="shop.html?category=womens">Shop Now</a>
+                </div>
+            </div>
+        </section>
+        <section class="trendy_clothes">
+            <h2>Trending Now</h2>
+            <div class="grid">
+            <div class="card">
+                <img src="shirt1.jpg" alt="Active shooter basketball graphic tee" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px; margin-bottom: 1rem;">
+                <h3>Graphic tee</h3>
+                <p>$12.99</p>
+                <a href="#">View Item</a>
+            </div>
+            <div class="card">
+                <img src="uniqloshirt.avif" alt="Trending Item 2" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px; margin-bottom: 1rem;">
+                <h3>broadcloth shirt long sleeve</h3>
+                <p>$35</p>
+                <a href="#">View Item</a>
+            </div>
+            <div class="card">
+                <img src="womendress.avif" alt="Trending Item 3" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px; margin-bottom: 1rem;">
+                <h3>Linen tiered dress</h3>
+                <p>$50.00</p>
+                <a href="#">View Item</a>
+            </div>
+            <div class="card">
+                <img src="sweatshirt.avif" alt="Trending Item 4" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px; margin-bottom: 1rem;">
+                <h3>cotton sweatshirt</h3>
+                <p>$32.99</p>
+                <a href="#">View Item</a>
+            </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Quick Links</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>About Us</h3>
+                    <p>Learn more about Shop.co</p>
+                    <a href="about.html">Read More</a>
+                </div>
+                <div class="card">
+                    <h3>Customer Service</h3>
+                    <p>Get help with your orders</p>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="card">
+                    <h3>Promotions</h3>
+                    <p>Check out our latest deals</p>
+                    <a href="promotions.html">View Deals</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 StyleHub. All rights reserved.</p>
+    </footer>
+</body>
+</html>
