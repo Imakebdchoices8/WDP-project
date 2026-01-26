@@ -9,14 +9,19 @@
 <body>
     <header>
         <nav>
-            <div class="logo">Shop.co</div>
+            <a href="/" class="logo">Shop.co</a>
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="{{ url_for('home') }}">New Arrivals</a></li>
+                <li><a href="/">Home</a></li>
                 <li><a href="shop">Shop</a></li>
                 <li><a href="about">About</a></li>
                 <li><a href="{{ url_for('contact') }}">Contact Us</a></li>
                 <li><a href="cart">Cart</a></li>
+                {% if session.get('user_id') %}
+                <li><a href="{{ url_for('logout') }}">Logout</a></li>
+                {% else %}
+                <li><a href="{{ url_for('login') }}">Login</a></li>
+                <li><a href="{{ url_for('signup') }}">Sign Up</a></li>
+                {% endif %}
             </ul>
         </nav>
     </header>
@@ -29,11 +34,11 @@
     </section>
 
     <div class="container">
-        <!-- New Arrivals -->
+        <!-- Top Categories -->
         <section class="section">
-            <h2>New Arrivals</h2>
+            <h2>Top Categories</h2>
             <div class="grid">
-                {% for item in new_arrivals %}
+                {% for item in top_categories %}
                 <div class="card">
                     <h3>{{ item.title }}</h3>
                     <p>{{ item.desc }}</p>
@@ -76,6 +81,7 @@
     </div>
 
     <footer>
+
         <p>&copy; 2026 Shop.co. All rights reserved.</p>
     </footer>
 </body>
